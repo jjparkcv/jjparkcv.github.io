@@ -1,741 +1,656 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <!-- Legacya -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JJ (Jeong Joon) Park · University of Michigan</title>
+  <meta name="description" content="Jeong Joon (JJ) Park, Assistant Professor of Computer Science and Engineering at the University of Michigan. Research in computer vision, graphics, 3D/4D reconstruction and generative modeling.">
+  <meta name="author" content="Jeong Joon Park">
+  <meta name="theme-color" content="#134074">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JJ (Jeong Joon) Park">
+  <meta property="og:description" content="Assistant Professor, University of Michigan CSE. Computer vision, graphics, 3D/4D reconstruction and generative modeling.">
+  <meta property="og:image" content="jjpark_files/jj_2023_800.jpg">
+  <meta name="twitter:card" content="summary">
 
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link href="./assets/dist/css/bootstrap.css" rel="stylesheet">
-    <!-- Bootstrap CSS -->
-    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous"> -->
-    <link rel="stylesheet" href="./jjpark_files/font-awesome.min.css"> <!--icon library-->
-    <script src="https://kit.fontawesome.com/533c2d0dc3.js" crossorigin="anonymous"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">   <!--web font-->
-    <link rel="stylesheet" href="./jjpark_files/style.css">
-    <link rel="stylesheet" href="./jjpark_files/academicons.min.css">
-    <link rel="shortcut icon" href="./jjpark_files/um.png" type="image/vnd.microsoft.icon" />
-    <script src="./jjpark_files/jquery.min.js"></script>
-    <script language="JavaScript">
-    function ShowHide(divId) {
-      $(divId).slideToggle(200);
-    }
-    </script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" href="./jjpark_files/academicons.min.css">
+  <link rel="icon" href="./jjpark_files/um.png" type="image/png">
 
-<!--             <a href="https://arxiv.org/pdf/2001.04642.pdf" target="_blank"> <video style="width:100%; max-width:320px; margin:10px align:center" autoplay muted loop controls>
-  <source src="./jjpark_files/test.mp4" type="video/mp4">
-</video> </a>
- -->
-    <title>JJ Park</title>
-    <style>
-  .card.mb-3 {
-    margin-bottom: 0.5rem !important;
-  }
-</style>
+  <!-- Bootstrap 4.5 (layout grid and cards only; no Bootstrap JavaScript is needed) -->
+  <link rel="stylesheet" href="./assets/dist/css/bootstrap.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <!-- Web font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;700&display=swap">
+  <!-- Site styles -->
+  <link rel="stylesheet" href="./jjpark_files/style.css?v=20261203b">
+</head>
+<body>
 
-  </head>
-  <body>
-    <!-- jj info -->
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-6 col-lg-4">
-          <img src="./jjpark_files/jj_2023.JPG" class="img-responsive img-rounded" style="width:100%; border-radius: 50%">
-        </div>
-        <div class="col-sm-6 col-lg-8">
-          <h1>JJ (Jeong Joon) Park</h1>
-          <h3><i class="far fa-envelope iconbtn"></i>jjparkcv (at) umich (dot) edu</h3>
-          <p> <b>I'm an assisant professor at the University of Michigan CSE. </b><br>  I'm broadly interested in computer vision, graphics, and artificial intelligence. My current research focus is on 3D/4D reconstruction and generative modeling and their applications to robotics, medical imaging, and scientific problems. I received <a href="https://cse.engin.umich.edu/stories/jeong-joon-park-receives-nsf-career-award">NSF CAREER Awards</a> in 2026.<br/>
-           <br>
-          <b>I'm looking for students and postdoc applicants!</b><br/> 
-           I encourage interested students to apply to the UMichigan CSE PhD program and mention my name in the application. If you have expertise on the following areas please apply:
+<!-- ===================== About ===================== -->
+<header class="container">
+  <div class="row">
+    <div class="col-sm-6 col-lg-4">
+      <img src="./jjpark_files/jj_2023_800.jpg" class="profile-photo" style="width:100%; border-radius:50%" alt="Portrait of Jeong Joon Park">
+    </div>
+    <div class="col-sm-6 col-lg-8">
+      <h1>JJ (Jeong Joon) Park</h1>
+      <h3><i class="far fa-envelope iconbtn" aria-hidden="true"></i>jjparkcv (at) umich (dot) edu</h3>
+      <p>
+        <b>I'm an assistant professor in Computer Science and Engineering (CSE) at the University of Michigan.</b><br>
+        I'm broadly interested in computer vision, graphics, and artificial intelligence. My current research focuses on 3D/4D reconstruction and generative modeling, and their applications to robotics, medical imaging, and scientific problems. I received an <a href="https://cse.engin.umich.edu/stories/jeong-joon-park-receives-nsf-career-award" target="_blank" rel="noopener">NSF CAREER Award</a> in 2026.
+      </p>
+      <p>
+        <b>I'm looking for students and postdocs!</b><br>
+        I encourage interested students to apply to the University of Michigan CSE PhD program and mention my name in the application. If you have expertise in the areas below, please apply.
+      </p>
 
-        </p>
-<details>
-    <summary>Prospective Students and Postdocs</summary>
-    I'm looking for PhD and postdoc applicants who have research experience with (but not limited to):
-      <ul>
-  <li>Geometric AI</li>
-  <li>Graphics or scientific simulation</li>
-  <li>Computer vision (including medical imaging) and generative models</li>
-  <li>Robot learning</li>  
-  <li>Machine learning</li>
-  <li>Computational Neuroscience</li>
-</ul>   
-For UMichigan undergrads and masters' students please send an email with resume -- note that I expect a significant time commitment (>15hrs/week).
-Unfortunately, I will not be able to respond to all emails.
+      <details>
+        <summary>Prospective Students and Postdocs</summary>
+        I'm looking for PhD and postdoc applicants who have research experience with (but not limited to):
+        <ul>
+          <li>Geometric AI</li>
+          <li>Graphics or scientific simulation</li>
+          <li>Computer vision (including medical imaging) and generative models</li>
+          <li>Robot learning</li>
+          <li>Machine learning</li>
+          <li>Computational neuroscience</li>
+        </ul>
+        University of Michigan undergraduate and master's students: please email me your resume. Note that I expect a significant time commitment (more than 15 hours per week). Unfortunately, I can't respond to every email.
+      </details>
 
-</details>
-<details>
-    <summary>Current Students</summary>
-    <!-- <a href="https://caoang327.github.io/"> Ang Cao</a> (2020-, co-advised with Justin Johnson)<br> -->
-    <!-- <a href="https://scholar.google.com/citations?user=6W_ACEEAAAAJ&hl=en">Zichen Wang</a> (2024- )<br> -->
-    <a href="https://maopaom.github.io/">Lixuan Chen</a> (2024-)<br>
-    <a href="https://liamjwang.github.io/">Liam Wang</a> (2024-, NSF GRFP Fellow)<br>
-    <a href="https://scholar.google.com/citations?user=4vstLzwAAAAJ&hl=en">Yunhao Luo</a> (2025-)<br>
-    <a href="https://hyelinnam.github.io./">Hyelin Nam</a> (2025-)<br>
-    <a href="https://www.linkedin.com/in/lxiao/">Ling Xiao</a> (2025-)<br>
-    <a href="https://cengman2017.github.io/">Christian Engman</a> (2026-)<br>
-    <a href="https://scholar.google.com/citations?user=JnlcclMAAAAJ&hl=en">Kevin Valencia</a> (2026-, DOE CSGF Fellow)<br>
-</details>
+      <details>
+        <summary>Current Students</summary>
+        <a href="https://maopaom.github.io/" target="_blank" rel="noopener">Lixuan Chen</a> (2024–)<br>
+        <a href="https://liamjwang.github.io/" target="_blank" rel="noopener">Liam Wang</a> (2024–, NSF GRFP Fellow)<br>
+        <a href="https://scholar.google.com/citations?user=4vstLzwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yunhao Luo</a> (2025–)<br>
+        <a href="https://hyelinnam.github.io/" target="_blank" rel="noopener">Hyelin Nam</a> (2025–)<br>
+        <a href="https://www.linkedin.com/in/lxiao/" target="_blank" rel="noopener">Ling Xiao</a> (2025–)<br>
+        <a href="https://cengman2017.github.io/" target="_blank" rel="noopener">Christian Engman</a> (2026–)<br>
+        <a href="https://scholar.google.com/citations?user=JnlcclMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Kevin Valencia</a> (2026–, DOE CSGF Fellow)
+      </details>
 
-<details>
-    <summary>Teaching</summary>
-    <a href="https://eecs442.github.io/">Undergraduate Computer Vision (EECS 442), WI 2024</a><br>
-    <a href="https://um-eecs542-fa2026.github.io/">Advanced Topics in Computer Vision (EECS 542), FA 2026</a><br>
-    <a href="https://um-graphics.github.io/">Computer Graphics and Generative Models, WI 2026</a><br>
-</details>
+      <details>
+        <summary>Teaching</summary>
+        <a href="https://um-eecs542-fa2026.github.io/" target="_blank" rel="noopener">Advanced Topics in Computer Vision (EECS 542), FA 2026</a><br>
+        <a href="https://um-graphics.github.io/" target="_blank" rel="noopener">Computer Graphics and Generative Models, WI 2026</a><br>
+        <a href="https://eecs442.github.io/" target="_blank" rel="noopener">Undergraduate Computer Vision (EECS 442), WI 2024</a>
+      </details>
 
+      <nav aria-label="Profiles">
+        <a class="largebtn" href="./jjpark_files/JJPARK_CV.pdf" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>CV</a>
+        <a class="largebtn" href="https://scholar.google.com/citations?user=aD5pXLoAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap iconbtn" aria-hidden="true"></i>SCHOLAR</a>
+        <a class="largebtn" href="https://www.linkedin.com/in/jeong-joon-park-5b958254/" target="_blank" rel="noopener"><i class="fab fa-linkedin iconbtn" aria-hidden="true"></i>LINKEDIN</a>
+        <a class="largebtn" href="https://x.com/jjpark3d" target="_blank" rel="noopener"><i class="fab fa-x-twitter iconbtn" aria-hidden="true"></i>X (TWITTER)</a>
+        <a class="largebtn" href="https://www.youtube.com/channel/UCQw0PoLCEOu6mGgwiryu4tg" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>YOUTUBE</a>
+      </nav>
+    </div>
+  </div>
+  <hr>
+</header>
 
-          <!-- I am fortunate to collaborate with my labmates at Stanford and UW, and mentors I met during my internships at Apple, Facebook, and Adobe. I was supported by <a href="https://machinelearning.apple.com/updates/introducing-apple-scholars-aiml"> Apple Fellowship </a> during my PhD studies. Prior to PhD, I received B.S. from Caltech, working at Pietro Perona's vision lab.</p> -->
-          <!-- <div style="text-align:center; vertical-align: left ;margin-top: 0px; margin-bottom: 20px;"> -->
-            <a href="./jjpark_files/JJPARK_CV.pdf"><button class="largebtn"><i class="far fa-file-alt iconbtn"></i>CV</button></a>
-            <a href="https://scholar.google.com/citations?user=aD5pXLoAAAAJ&hl=en&oi=sra"><button class="largebtn"><i class="fas fa-graduation-cap iconbtn"></i>SCHOLAR</button> </a>
-            <a href="https://www.linkedin.com/in/jeong-joon-park-5b958254/"><button class="largebtn"><i class="fab fa-linkedin iconbtn"></i>LINKEDIN</button></a>
-            <a href="https://twitter.com/jjpark3d"><button class="largebtn"><i class="fab fa-twitter iconbtn"></i>TWITTER</button> </a>
-            <a href="https://www.youtube.com/channel/UCQw0PoLCEOu6mGgwiryu4tg"><button class="largebtn"><i class="fab fa-youtube iconbtn"></i>YOUTUBE</button> </a>
-          <!-- </div> -->
-        </div>
+<!-- ===================== Publications ===================== -->
+<main>
+  <h2 id="publications">Publications</h2>
+  <p class="pub-note">* equal contribution &nbsp;·&nbsp; † equal advising</p>
+
+  <!--
+    To add a paper, copy one <article class="card pub"> block below and edit it.
+    Newest papers go at the top.
+  -->
+
+  <!-- DriveBlox -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/driveblox.gif" alt="DriveBlox: a code-defined blocks world (left) rendered into a photorealistic driving video (right)" loading="lazy">
       </div>
-      <hr>
-    </div>
-    <h2 align ="center">Publications</h2>
-
-<!-- first publication -->
-
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/ENS.gif" class="card-img" style="width:100%; max-width:350px;">
-    </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>Error-Conditioned Neural Solvers
-</h5>
-            <p class="card-text author">Haina Jiang*, Liam Wang*, Peng-Chen Chen, Min Seop Kwak, Seungryong Kim, Brian Bell, Jeong Joon Park
- <br><em>arXiv Preprint</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2606.27354" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://neuralsolver.github.io/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory</h5>
+          <p class="card-text author">Min-Seop Kwak, Hyelin Nam, Yunhao Luo, Praveen Abbaraju, Subrata Kumar Kundu, Seungryong Kim, Jeong Joon Park<br><em>arXiv Preprint</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2612.04169" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://minseop-kwak.github.io/DriveBlox/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+          <a class="smallbtn" href="https://github.com/minseop-kwak/DriveBlox" target="_blank" rel="noopener"><i class="fas fa-code iconbtn" aria-hidden="true"></i>Code</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/sierpinskicam-teaser2.gif" class="card-img" style="width:100%; max-width:350px;">
-    </div>
+  <!-- MEMO -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/memo.gif" alt="MEMO: per-frame render, shaded mesh, and normals of dynamic objects" loading="lazy">
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>SierpinskiCam: Camera-Controlled Video Retaking <br>with Sierpinski Triangle Pattern Cues
-</h5>
-            <p class="card-text author">Suttisak Wizadwongsa*, Hyelin Nam*, Supasorn Suwajanakorn, Jeong Joon Park
-
-
- <br><em>NeurIPS 2026</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2606.17310" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://hyelinnam.github.io/SierpinskiCam/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">MEMO: A Mesh for Every Moment</h5>
+          <p class="card-text author">Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman<br><em>arXiv Preprint</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2611.34939" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://memo-4d.github.io/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+          <a class="smallbtn" href="https://github.com/royorel/MEMO" target="_blank" rel="noopener"><i class="fas fa-code iconbtn" aria-hidden="true"></i>Code</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-<video autoplay muted loop playsinline src="./jjpark_files/pdmr.mp4" class="card-img" style="width:100%; max-width:300px;"></video></div>
+  <!-- PhysiCalWorld -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/physicalworld.gif" alt="PhysiCalWorld: DINO-WM predictions with and without in-context physics calibration on a beer-pong task" loading="lazy">
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>Prospective Dynamic 3D MRI Reconstruction <br>via Latent-Space Motion Tracking from Single Measurement
-</h5>
-            <p class="card-text author">Lixuan Chen, Zhongnan Liu, Jesse Hamilton, James Balter, <br>Jeong Joon Park<sup>†</sup>, Liyue Shen<sup>†</sup>
-
-
-
- <br><em>CVPR 2026</em><br>
-</p> 
-              <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.html" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">PhysiCalWorld: In-Context Physics Calibration for World Models</h5>
+          <p class="card-text author">Yunhao Luo*, Wentao He*, Yinpei Dai, Hyelin Nam, Hongze Fu, Joyce Chai, Nima Fazeli<sup>†</sup>, Jeong Joon Park<sup>†</sup><br><em>arXiv Preprint</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2610.30125" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://physical-world.github.io/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+          <a class="smallbtn" href="https://github.com/physical-world/physical-world-release" target="_blank" rel="noopener"><i class="fas fa-code iconbtn" aria-hidden="true"></i>Code</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/moe3d.png" class="card-img" style="width:100%; max-width:350px;">
-    </div>
+  <!-- Error-Conditioned Neural Solvers -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/ENS.gif" alt="Error-Conditioned Neural Solvers teaser" loading="lazy">
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>MoE3D: A Mixture-of-Experts Module <Br>for 3D Reconstruction
-</h5>
-            <p class="card-text author">Zichen Wang, Ang Cao, Liam Wang, Jeong Joon Park
-
-
- <br><em>WACV 2027</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2601.05208" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">Error-Conditioned Neural Solvers</h5>
+          <p class="card-text author">Haina Jiang*, Liam Wang*, Peng-Chen Chen, Min Seop Kwak, Seungryong Kim, Brian Bell, Jeong Joon Park<br><em>arXiv Preprint</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2606.27354" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://neuralsolver.github.io/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/gen_aug.png" class="card-img" style="width:100%; max-width:350px;">
-    </div>
+  <!-- SierpinskiCam -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/sierpinskicam-teaser2.gif" alt="SierpinskiCam teaser" loading="lazy">
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>Generative Spatiotemporal Data Augmentation
-</h5>
-            <p class="card-text author">Jinfan Zhou, Lixin Luo, Sungmin Eum, Heesung Kwon, Jeong Joon Park
-
-
- <br><em>arXiv Preprint</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2512.12508" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">SierpinskiCam: Camera-Controlled Video Retaking with Sierpinski Triangle Pattern Cues</h5>
+          <p class="card-text author">Suttisak Wizadwongsa*, Hyelin Nam*, Supasorn Suwajanakorn, Jeong Joon Park<br><em>NeurIPS 2026</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2606.17310" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://hyelinnam.github.io/SierpinskiCam/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/videopde.gif" class="card-img" style="width:100%; max-width:350px;">
-    </div>
+  <!-- Prospective Dynamic 3D MRI -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <video src="./jjpark_files/pdmr.mp4" autoplay muted loop playsinline preload="metadata" style="max-width:300px;" aria-label="Dynamic 3D MRI reconstruction teaser"></video>
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>VideoPDE: Unified Generative PDE Solving via Video Inpainting Diffusion Models
-
-</h5>
-            <p class="card-text author">Edward Li, Zichen Wang, Jiahe Huang, Jeong Joon Park
- <br><em>arXiv Preprint</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2506.13754" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://videopde.github.io/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">Prospective Dynamic 3D MRI Reconstruction via Latent-Space Motion Tracking from Single Measurement</h5>
+          <p class="card-text author">Lixuan Chen, Zhongnan Liu, Jesse Hamilton, James Balter, Jeong Joon Park<sup>†</sup>, Liyue Shen<sup>†</sup><br><em>CVPR 2026</em></p>
+          <a class="smallbtn" href="https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.html" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/spiner.gif" class="card-img" style="width:100%; max-width:350px;">
-    </div>
+  <!-- MoE3D -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/moe3d.png" alt="MoE3D teaser" loading="lazy">
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>Single-Spoke Motion-Compensated Dynamic <br>3D MRI Reconstruction via Neural Representation
-</h5>
-            <p class="card-text author">Lixuan Chen, James M Balter, Liyue Shen, Jeong Joon Park
-
- <br><em>MICCAI 2025</em><br>
-</p> 
-              <a href="https://papers.miccai.org/miccai-2025/paper/0398_paper.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-<a href="./jjpark_files/spiner.mp4" target="_blank">
-  <button class="smallbtn">
-    <i class="fas fa-play iconbtn"></i> Video
-  </button>
-</a>
-              <br>
-              </p>
-          </div>
+        <div class="card-body">
+          <h5 class="card-title">MoE3D: A Mixture-of-Experts Module for 3D Reconstruction</h5>
+          <p class="card-text author">Zichen Wang, Ang Cao, Liam Wang, Jeong Joon Park<br><em>WACV 2027</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2601.05208" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
         </div>
       </div>
     </div>
+  </article>
 
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4 d-flex align-items-center justify-content-center">
-      <img src="./jjpark_files/sirdiff.gif" class="card-img" style="width:100%; max-width:350px;">
-    </div>
+  <!-- Generative Spatiotemporal Data Augmentation -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/gen_aug.png" alt="Generative Spatiotemporal Data Augmentation teaser" loading="lazy">
+      </div>
       <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>SIR-DIFF: Sparse Image Sets Restoration with <br>Multi-View Diffusion Model</h5>
-            <p class="card-text author">Yucheng Mao, Boyang Wang, Nilesh Kulkarni, Jeong Joon Park
+        <div class="card-body">
+          <h5 class="card-title">Generative Spatiotemporal Data Augmentation</h5>
+          <p class="card-text author">Jinfan Zhou, Lixin Luo, Sungmin Eum, Heesung Kwon, Jeong Joon Park<br><em>arXiv Preprint</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2512.12508" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+        </div>
+      </div>
+    </div>
+  </article>
 
- <br><em>CVPR 2025</em><br>
-</p> 
-              <a href="https://arxiv.org/pdf/2503.14463" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://myc634.github.io/sirdiff/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
+  <!-- VideoPDE -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/videopde.gif" alt="VideoPDE teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">VideoPDE: Unified Generative PDE Solving via Video Inpainting Diffusion Models</h5>
+          <p class="card-text author">Edward Li, Zichen Wang, Jiahe Huang, Jeong Joon Park<br><em>arXiv Preprint</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2506.13754" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://videopde.github.io/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Single-Spoke MRI (SPINER) -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/spiner.gif" alt="Single-spoke dynamic 3D MRI reconstruction teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Single-Spoke Motion-Compensated Dynamic 3D MRI Reconstruction via Neural Representation</h5>
+          <p class="card-text author">Lixuan Chen, James M. Balter, Liyue Shen, Jeong Joon Park<br><em>MICCAI 2025</em></p>
+          <a class="smallbtn" href="https://papers.miccai.org/miccai-2025/paper/0398_paper.pdf" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="./jjpark_files/spiner.mp4" target="_blank" rel="noopener"><i class="fas fa-play iconbtn" aria-hidden="true"></i>Video</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- SIR-DIFF -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/sirdiff.gif" alt="SIR-DIFF teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">SIR-DIFF: Sparse Image Sets Restoration with Multi-View Diffusion Model</h5>
+          <p class="card-text author">Yucheng Mao, Boyang Wang, Nilesh Kulkarni, Jeong Joon Park<br><em>CVPR 2025</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2503.14463" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://myc634.github.io/sirdiff/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- This&That -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/thisandthat.gif" alt="This&amp;That teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">This&amp;That: Language-Gesture Controlled Video Generation for Robot Planning</h5>
+          <p class="card-text author">Boyang Wang, Nikhil Sridhar, Chao Feng, Mark Van der Merwe, Adam Fishman, Nima Fazeli, Jeong Joon Park<br><em>ICRA 2025</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2407.05530" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://cfeng16.github.io/this-and-that/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- LIFT-GS -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/liftgs.gif" alt="3D visual language grounding (LIFT-GS) teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">3D Visual Language Grounding via Render-Supervised Distillation from 2D VLMs</h5>
+          <p class="card-text author">Ang Cao, Sergio Arnaud, Oleksandr Maksymets, …, Justin Johnson, Jeong Joon Park, Alexander Sax<br><em>ICML 2025</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2502.20389" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://liftgs.github.io/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Cocoon -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/cocoon2.png" alt="Cocoon teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Cocoon: Robust Multi-Modal Perception with Uncertainty-Aware Sensor Fusion</h5>
+          <p class="card-text author">Minkyoung Cho, Yulong Cao, Jiachen Sun, Qingzhao Zhang, Marco Pavone, Jeong Joon Park, Heng Yang, Zhuoqing Mao<br><em>ICLR 2025</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2410.12592" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://minkyoungcho.github.io/cocoon/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- DiffusionPDE -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/ns_inverse.gif" alt="DiffusionPDE teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">DiffusionPDE: Generative PDE-Solving Under Partial Observation</h5>
+          <p class="card-text author">Jiahe Huang, Guandao Yang, Zichen Wang, Jeong Joon Park<br><em>NeurIPS 2024</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2406.17763" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://jhhuang.tech/Diffusion-PDE/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- TC4D -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/tc4d.gif" alt="TC4D teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">TC4D: Trajectory-Conditioned Text-to-4D Generation</h5>
+          <p class="card-text author">S. Bahmani, X. Liu, Y. Wang, I. Skorokhodov, V. Rong, Z. Liu, X. Liu, J.J. Park, S. Tulyakov, G. Wetzstein, A. Tagliasacchi, D.B. Lindell<br><em>ECCV 2024</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2403.17920" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://sherwinbahmani.github.io/tc4d/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4D-fy -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/4dfy.gif" alt="4D-fy teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling</h5>
+          <p class="card-text author">S. Bahmani, I. Skorokhodov, V. Rong, G. Wetzstein, L. Guibas, P. Wonka, S. Tulyakov, J.J. Park, A. Tagliasacchi, D.B. Lindell<br><em>CVPR 2024</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2311.17984" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://sherwinbahmani.github.io/4dfy/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- FAR -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/far_thumbnail.png" alt="FAR teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">FAR: Flexible, Accurate and Robust 6DoF Relative Camera Pose Estimation</h5>
+          <p class="card-text author">Chris Rockwell, Nilesh Kulkarni, Linyi Jin, Jeong Joon Park, Justin Johnson, David F. Fouhey<br><em>CVPR 2024 (Highlight)</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2403.03221" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://crockwell.github.io/far" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- CurveCloudNet -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <img src="./jjpark_files/curve.png" alt="CurveCloudNet teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">CurveCloudNet: Processing Point Clouds with 1D Structure</h5>
+          <p class="card-text author">C. Stearns, D. Rempe, A. Fu, J. Liu, S. Mascha, J.J. Park, D. Paschalidou, L. Guibas<br><em>CVPR 2024</em></p>
+          <details class="pub-summary">
+            <summary>Summary</summary>
+            We introduce a new point cloud processing scheme which takes advantage of the curve-like structure inherent to modern depth sensors. While existing backbones discard the rich 1D traversal patterns, CurveCloudNet parameterizes the point cloud as a collection of polylines (a “curve cloud”), establishing a local surface-aware ordering on the points.
+          </details>
+          <a class="smallbtn" href="https://arxiv.org/abs/2303.12050" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- GeNVS -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <video src="./jjpark_files/diffusion3d.mp4" autoplay muted loop playsinline preload="metadata" style="max-width:320px;" aria-label="GeNVS novel view synthesis teaser"></video>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">GeNVS: Generative Novel View Synthesis with 3D-Aware Diffusion Models</h5>
+          <p class="card-text author">E. Chan*, K. Nagano*, M. Chan*, A. Bergman*, J.J. Park*, A. Levy, M. Aittala, S. De Mello, T. Karras, G. Wetzstein<br><em>ICCV 2023 (Oral)</em></p>
+          <details class="pub-summary">
+            <summary>Summary</summary>
+            We present a diffusion model for 3D-aware generative novel view synthesis from as few as a single input image. Our model samples from the distribution of possible renderings consistent with the input and is capable of rendering plausible novel views of unbounded regions.
+          </details>
+          <a class="smallbtn" href="https://arxiv.org/abs/2304.02602" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://nvlabs.github.io/genvs/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- CC3D -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media narrow">
+        <img src="./jjpark_files/cc3d.png" alt="CC3D teaser" loading="lazy">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">CC3D: Layout-Conditioned Generation of Compositional 3D Scenes</h5>
+          <p class="card-text author">Sherwin Bahmani*, Jeong Joon Park*, Despoina Paschalidou, Xingguang Yan, Gordon Wetzstein, Leonidas Guibas, Andrea Tagliasacchi<br><em>ICCV 2023</em></p>
+          <details class="pub-summary">
+            <summary>Summary</summary>
+            We introduce a conditional generative model that synthesizes complex 3D scenes conditioned on 2D semantic scene layouts. Different from most existing 3D GANs that operate on aligned single objects, we focus on generating complex 3D scenes with multiple objects, by modeling the compositional nature of 3D scenes.
+          </details>
+          <a class="smallbtn" href="https://arxiv.org/abs/2303.12074" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://sherwinbahmani.github.io/cc3d/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- LEGO-Net -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2301.09629" target="_blank" rel="noopener"><img src="./jjpark_files/LEGO-Net.png" alt="LEGO-Net teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">LEGO-Net: Learning Regular Rearrangements of Objects in Rooms</h5>
+          <p class="card-text author">Qiuhong Anna Wei, Sijie Ding*, Jeong Joon Park*, Rahul Sajnani, Adrien Poulenard, Srinath Sridhar, Leonidas Guibas<br><em>CVPR 2023</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2301.09629" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://ivl.cs.brown.edu/research/lego-net.html" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- SinGRAF -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media narrow">
+        <a href="https://arxiv.org/abs/2211.17260" target="_blank" rel="noopener"><img src="./jjpark_files/singraf.gif" alt="SinGRAF teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">SinGRAF: Learning a 3D Generative Radiance Field for a Single Scene</h5>
+          <p class="card-text author">Minjung Son*, Jeong Joon Park*, Leonidas Guibas, Gordon Wetzstein<br><em>CVPR 2023</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2211.17260" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="http://www.computationalimaging.org/publications/singraf/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ALTO -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2212.04096" target="_blank" rel="noopener"><img src="./jjpark_files/ALTO.png" alt="ALTO teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">ALTO: Alternating Latent Topologies for Implicit 3D Reconstruction</h5>
+          <p class="card-text author">Zhen Wang*, Shijie Zhou*, Jeong Joon Park, Despoina Paschalidou, Suya You, Gordon Wetzstein, Leonidas Guibas, Achuta Kadambi<br><em>CVPR 2023</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2212.04096" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="http://visual.ee.ucla.edu/alto.htm" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Part-Aware Editable 3D Shapes -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2303.09554" target="_blank" rel="noopener"><img src="./jjpark_files/part-aware.gif" alt="Part-aware editable 3D shapes teaser" loading="lazy" style="width:90%;"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Generating Part-Aware Editable 3D Shapes without 3D Supervision</h5>
+          <p class="card-text author">Konstantinos Tertikas, Despoina Paschalidou, Boxiao Pan, Jeong Joon Park, Mikaela Angelina Uy, Ioannis Emiris, Yannis Avrithis, Leonidas Guibas<br><em>CVPR 2023</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2303.09554" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://ktertikas.github.io/part_nerf" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 3D-Aware Video Generation -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2206.14797" target="_blank" rel="noopener"><img src="./jjpark_files/4dgan.gif" alt="3D-aware video generation teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">3D-Aware Video Generation</h5>
+          <p class="card-text author">S. Bahmani, J.J. Park, D. Paschalidou, H. Tang, G. Wetzstein, L. Guibas, L. Van Gool, R. Timofte<br><em>Transactions on Machine Learning Research (TMLR) 2023</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2206.14797" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://sherwinbahmani.github.io/3dvidgen/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- StyleSDF -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2112.11427" target="_blank" rel="noopener"><img src="./jjpark_files/stylesdf.png" alt="StyleSDF teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">StyleSDF: High-Resolution 3D-Consistent Image and Geometry Generation</h5>
+          <p class="card-text author">R. Or-El, X. Luo, M. Shan, E. Shechtman, J.J. Park, I. Kemelmacher-Shlizerman<br><em>CVPR 2022 (Oral)</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2112.11427" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://stylesdf.github.io/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- BACON -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2112.04645" target="_blank" rel="noopener"><img src="./jjpark_files/cvpr2022lindell.png" alt="BACON teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">BACON: Band-limited Coordinate Networks for Multiscale Scene Representation</h5>
+          <p class="card-text author">David Lindell, Dave Van Veen, Jeong Joon Park, Gordon Wetzstein<br><em>CVPR 2022 (Oral)</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2112.04645" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://davidlindell.com/publications/bacon" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Seeing the World in a Bag of Chips -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/2001.04642" target="_blank" rel="noopener"><img src="./jjpark_files/chips.gif" alt="Seeing the World in a Bag of Chips teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Seeing the World in a Bag of Chips</h5>
+          <p class="card-text author">Jeong Joon Park, Aleksander Holynski, Steve Seitz<br><em>CVPR 2020 (Oral)</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/2001.04642" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://youtu.be/7m8EKYCcHys" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>1-min Summary</a>
+          <a class="smallbtn" href="https://youtu.be/earouS3eyn0" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>Oral Talk</a>
+          <a class="smallbtn" href="https://youtu.be/9t_Rx6n1HGA" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>Video</a>
+          <div>
+            <a class="press" href="https://www.wired.com/story/how-to-see-the-worlds-reflection-from-a-bag-of-chips/" target="_blank" rel="noopener"><i class="far fa-newspaper iconbtn" aria-hidden="true"></i>WIRED</a>
+            <a class="press" href="https://www.scientificamerican.com/article/a-shiny-snack-bags-reflections-can-reconstruct-the-room-around-it/" target="_blank" rel="noopener"><i class="far fa-newspaper iconbtn" aria-hidden="true"></i>Scientific American</a>
           </div>
         </div>
       </div>
     </div>
+  </article>
 
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/thisandthat.gif" class="card-img" style="width:100%; max-width:350px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">This&That: Language-Gesture Controlled Video Generation for Robot Planning</h5>
-            <p class="card-text author">Boyang Wang, Nikhil Sridhar, Chao Feng, Mark Van der Merwe, Adam Fishman, Nima Fazeli, Jeong Joon Park
-
- <br><em>ICRA 2025</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2407.05530" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://cfeng16.github.io/this-and-that/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
+  <!-- DeepSDF -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/1901.05103" target="_blank" rel="noopener"><img src="./jjpark_files/deepsdf.png" alt="DeepSDF teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">DeepSDF: Learning Continuous Signed Distance Functions for Shape Representation</h5>
+          <p class="card-text author">Jeong Joon Park, Peter Florence, Julian Straub, Richard Newcombe, Steven Lovegrove<br><em>CVPR 2019 (Oral, <b>Best Paper Award Finalist</b>)</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/1901.05103" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://youtu.be/0lLnHe0xbZE?t=1404" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>Oral Talk</a>
+          <a class="smallbtn" href="https://youtu.be/LILRJzMQw5o" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>Video</a>
+          <a class="smallbtn" href="https://github.com/facebookresearch/DeepSDF" target="_blank" rel="noopener"><i class="fas fa-code iconbtn" aria-hidden="true"></i>Code</a>
         </div>
       </div>
     </div>
+  </article>
 
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-<div class="col-md-4 d-flex align-items-center justify-content-center">
-  <img src="./jjpark_files/liftgs.gif" class="card-img" style="width:100%; max-width:350px;">
-</div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"><br>3D Visual Language Grounding via <br>Render-Supervised Distillation from 2D VLMs
-</h5>
-            <p class="card-text author">Ang Cao, Sergio Arnaud, Oleksandr Maksymets, ..., <br> Justin Johnson, Jeong Joon Park, Alexander Sax
-
-
-
- <br><em>ICML 2025</em><br>
-</p> 
-              <a href="https://arxiv.org/pdf/2502.20389" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://liftgs.github.io/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              </p>
-          </div>
+  <!-- Surface Light Field Fusion -->
+  <article class="card pub">
+    <div class="row no-gutters align-items-center">
+      <div class="col-md-4 pub-media">
+        <a href="https://arxiv.org/abs/1809.02057" target="_blank" rel="noopener"><img src="./jjpark_files/slfusion.png" alt="Surface Light Field Fusion teaser" loading="lazy"></a>
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Surface Light Field Fusion</h5>
+          <p class="card-text author">Jeong Joon Park, Richard Newcombe, Steve Seitz<br><em>3DV 2018 (Oral)</em></p>
+          <a class="smallbtn" href="https://arxiv.org/abs/1809.02057" target="_blank" rel="noopener"><i class="far fa-file-alt iconbtn" aria-hidden="true"></i>Paper</a>
+          <a class="smallbtn" href="https://grail.cs.washington.edu/projects/slfusion/" target="_blank" rel="noopener"><i class="far fa-window-maximize iconbtn" aria-hidden="true"></i>Website</a>
+          <a class="smallbtn" href="https://youtu.be/CLQIkchy3Ak" target="_blank" rel="noopener"><i class="fab fa-youtube iconbtn" aria-hidden="true"></i>Video</a>
         </div>
       </div>
     </div>
+  </article>
+</main>
 
+<footer class="site-footer">
+  © 2026 Jeong Joon Park · Last updated December 2026
+</footer>
 
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/cocoon2.png" class="card-img" style="width:100%; max-width:350px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">Cocoon: Robust Multi-Modal Perception With Uncertinaty-Aware Sensor Fusion</h5>
-            <p class="card-text author">Minkyoung Cho, Yulong Cao, Jiachen Sun, Qingzhao Zhang, Marco Pavone, Jeong Joon Park, Heng Yang, Zhuoqing Mao
- <br><em>ICLR 2025</em><br>
-</p> 
-              <a href="https://arxiv.org/pdf/2410.12592" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://minkyoungcho.github.io/cocoon//" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/ns_inverse.gif" class="card-img" style="width:110%; max-width:360px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">DiffusionPDE: Generative PDE-Solving Under Partial Observation</h5>
-            <p class="card-text author">Jiahe Huang, Guandao Yang, Zichen Wang, Jeong Joon Park
- <br><em>NeurIPS 2024</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2406.17763" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://jhhuang.tech/Diffusion-PDE/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/tc4d.gif" class="card-img" style="width:110%; max-width:350px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">TC4D: Trajectory-Conditioned Text-to-4D Generation</h5>
-            <p class="card-text author">S. Bahmani, X. Liu, Y. Wang, I. Skorokhodov, V. Rong, Z. Liu, X. Liu,
-<br>JJ Park, S. Tulyakov, G. Wetzstein, A. Tagliasacchi, D Lindell 
- <br><em>ECCV 2024</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2403.17920" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://sherwinbahmani.github.io/tc4d/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/4dfy.gif" class="card-img" style="width:110%; max-width:350px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">4D-fy: Text-to-4D Generation Using Hybrid Score Distillation Sampling</h5>
-            <p class="card-text author">S. Bahmani, I. Skorokhodov, V. Rong, G. Wetzstein, L. Guibas, P. Wonka, S. Tulyakov, J.J. Park, A. Tagliasacchi, D.B. Lindell 
- <br><em>CVPR 2024</em><br>
-</p> 
-              <a href="https://arxiv.org/pdf/2311.17984.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://sherwinbahmani.github.io/4dfy/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/far_thumbnail.png" class="card-img" style="width:110%; max-width:350px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title"> FAR: Flexible, Accurate and Robust 6DoF Relative Camera Pose Estimation</h5>
-            <p class="card-text author">Chris Rockwell, Nilesh Kulkarni, Linyi Jin, <br> Jeong Joon Park, Justin Johnson, David F. Fouhey 
- <br><em>CVPR 2024 (Highlight)</em><br>
-</p> 
-              <a href="https://arxiv.org/abs/2403.03221" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://crockwell.github.io/far" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/curve.png" class="card-img" style="width:110%; max-width:340px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">CurveCloudNet: Processing Point Clouds with <br>1D Structure</h5>
-            <p class="card-text author"> C. Stearns, D. Rempe, A. Fu, J. Liu, S. Mascha, JJ Park, D. Paschalidou, L. Guibas <br><em>CVPR 2024</em><br>
-            <details>
-    <summary><font size="4rem">Summary</font></summary>
-    <font size="4rem"> We introduce a new point cloud processing scheme which takes advantage of the curve-like structure inherent to modern depth sensors. While existing backbones discard the rich 1D traversal patterns, CurveCloudNet parameterizes the point cloud as a collection of polylines (a "curve cloud”), establishing a local surface-aware ordering on the points.</font>
-</details></p>
-              <a href="https://arxiv.org/pdf/2303.12050.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-        <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><video autoplay muted loop src="./jjpark_files/diffusion3d.mp4" class="card-img" style="width:100%; max-width:320px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">GeNVS: Generative Novel View Synthesis with <br>3D-Aware Diffusion Models</h5>
-            <p class="card-text author">E. Chan*, K Nagano*, M Chan*, A. Bergman*, JJ Park*, <br>A. Levy, M. Aittala, S. Mello, T. Karras, G. Wetzstein
- <br><em>ICCV 2023 (Oral)</em><br>
- <details>
-    <summary><font size="4rem">Summary</font></summary>
-    <font size="4rem">We present a diffusion model for 3D-aware generative novel view synthesis from as few as a single input image. Our model samples from the distribution of possible renderings consistent with the input and is capable of rendering plausible novel views of unbounded regions.</font>
-</details>
-</p> 
-              <a href="https://arxiv.org/pdf/2304.02602.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://nvlabs.github.io/genvs/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><img src="./jjpark_files/cc3d.png" class="card-img" style="width:80%; max-width:320px; margin:10px align:center">
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">CC3D: Layout-Conditioned Generation of Compositional 3D Scenes</h5>
-            <p class="card-text author">Sherwin Bahmani*,
-Jeong Joon Park*,
-Despoina Paschalidou,
-Xingguang Yan,
-Gordon Wetzstein,
-Leonidas Guibas,
-Andrea Tagliasacchi  <br><em>ICCV 2023</em><br>
- <details>
-    <summary><font size="4rem">Summary</font></summary>
-    <font size="4rem"> We introduce a conditional generative model that synthesizes complex 3D scenes conditioned on 2D semantic scene layouts. Different from most
-existing 3D GANs that operate on aligned
-single objects, we focus on generating complex 3D scenes
-with multiple objects, by modeling the compositional nature
-of 3D scenes.</font>
-</details>
-</p>
-              <a href="https://arxiv.org/pdf/2303.12074.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-                            <a href="https://sherwinbahmani.github.io/cc3d/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><a href="https://arxiv.org/pdf/2301.09629.pdf" target="_blank"><img src="./jjpark_files/LEGO-Net.png" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">LEGO-Net: Learning Regular Rearrangements <br>of Objects in Rooms</h5>
-            <p class="card-text author">Qiuhong Anna Wei, Sijie Ding*, Jeong Joon Park*, Rahul Sajnani, Adrien Poulenard, Srinath Sridhar, Leonidas Guibas
- <br><em>CVPR 2023</em><br></p>
-              <a href="https://arxiv.org/pdf/2301.09629.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://ivl.cs.brown.edu/research/lego-net.html" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><a href="https://arxiv.org/pdf/2211.17260.pdf" target="_blank"><img src="./jjpark_files/singraf.gif" class="card-img" style="width:80%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">SinGRAF: Learning a 3D Generative Radiance Field <br> for a Single Scene</h5>
-            <p class="card-text author">Minjung Son*, Jeong Joon Park*, Leonidas Guibas, Gordon Wetzstein <br><em>CVPR 2023</em><br></p>
-              <a href="https://arxiv.org/pdf/2211.17260.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="http://www.computationalimaging.org/publications/singraf/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><a href="https://arxiv.org/pdf/2212.04096.pdf" target="_blank"><img src="./jjpark_files/ALTO.png" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">ALTO: Alternating Latent Topologies <br>for Implicit 3D Reconstruction</h5>
-            <p class="card-text author">Zhen Wang*, Shijie Zhou*, Jeong Joon Park, Despoina Paschalidou, Suya You, Gordon Wetzstein, Leonidas Guibas, Achuta Kadambi
- <br><em>CVPR 2023</em><br></p>
-              <a href="https://arxiv.org/pdf/2212.04096.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="http://visual.ee.ucla.edu/alto.htm/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-            <a href="https://arxiv.org/pdf/2303.09554.pdf" target="_blank"><img src="./jjpark_files/part-aware.gif" class="card-img" style="width:90%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">Generating Part-Aware Editable 3D Shapes <br>without 3D Supervision</h5>
-            <p class="card-text author">Konstantinos Tertikas, Despoina Paschalidou, Boxiao Pan, Jeong Joon Park, Mikaela Angelina Uy, Ioannis Emiris, Yannis Avrithis, Leonidas Guibas
- <br><em>CVPR 2023</em><br></p>
-              <a href="https://arxiv.org/pdf/2303.09554.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://ktertikas.github.io/part_nerf" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-          <br><a href="https://arxiv.org/pdf/2206.14797.pdf" target="_blank"><img src="./jjpark_files/4dgan.gif" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">3D-Aware Video Generation</h5>
-            <p class="card-text author">S. Bahmani, J. J. Park, D. Paschalidou, H. Tang, <br> G. Wetzstein, L. Guibas, L. V. Gool, R. Timofte <br><em>Transactions on Machine Learning Research (TMLR) 2023</em><br></p>
-              <a href="https://arxiv.org/pdf/2206.14797.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://sherwinbahmani.github.io/3dvidgen/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-            <a href="https://arxiv.org/pdf/2112.11427.pdf" target="_blank"><img src="./jjpark_files/stylesdf.png" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">StyleSDF: High-Resolution 3D-Consistent Image and Geometry Generation</h5>
-            <p class="card-text author">R. Or-El, X. Luo, M. Shan, E. Shechtman, J. J. Park, I. Kemelmacher-Shlizerman <br><em>CVPR 2022 (Oral)</em><br></p>
-              <a href="https://arxiv.org/pdf/2112.11427.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://stylesdf.github.io/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-<!-- first publication -->
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-            <a href="https://arxiv.org/pdf/2112.04645.pdf" target="_blank"><img src="./jjpark_files/cvpr2022lindell.png" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">BACON: Band-limited Coordinate Networks for Multiscale Scene Representation</h5>
-            <p class="card-text author">David Lindell, Dave Van Veen, Jeong Joon Park, and Gordon Wetzstein <br><em>CVPR 2022 (Oral)</em><br></p>
-              <a href="https://arxiv.org/pdf/2112.04645.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://davidlindell.com/publications/bacon" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <br><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-<!-- first publication -->
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-            <a href="https://arxiv.org/pdf/2001.04642.pdf" target="_blank"><img src="./jjpark_files/chips.gif" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">Seeing the World in a Bag of Chips</h5>
-            <p class="card-text author">Jeong Joon Park, Aleksander Holynski, Steve Seitz<br><em>CVPR 2020 (Oral)</em><br></p>
-              <a href="https://arxiv.org/pdf/2001.04642.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://youtu.be/7m8EKYCcHys" target="_blank"><button class="smallbtn"><i class="fab fa-youtube iconbtn"></i>1min-Summary</button></a>
-              <a href="https://youtu.be/earouS3eyn0" target="_blank"><button class="smallbtn"><i class="fab fa-youtube iconbtn"></i>Oral-Talk</button></a>
-              <a href="https://youtu.be/9t_Rx6n1HGA" target="new"><button class="smallbtn"><i class="fab fa-youtube iconbtn"></i>Video</button></a>
-              <br><br>
-              <a href="https://www.wired.com/story/how-to-see-the-worlds-reflection-from-a-bag-of-chips/" target="_blank" class="press"><i class="far fa-newspaper iconbtn"></i>WIRED</a>
-              <a href="https://www.scientificamerican.com/article/a-shiny-snack-bags-reflections-can-reconstruct-the-room-around-it/" target="_blank"><i class="far fa-newspaper iconbtn"></i>Scientific American</a><br>
-              </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-<!-- second publication -->
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-            <br><a href="https://arxiv.org/pdf/1901.05103.pdf" target="_blank"><img src="./jjpark_files/deepsdf.png" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">DeepSDF: Learning Continuous Signed Distance Functions for Shape Representation</h5>
-            <p class="card-text author">Jeong Joon Park, Peter Florence, Julian Straub, Richard Newcombe, Steven Lovegrove<br><em>CVPR 2019 (Oral, <b>Best Paper Award Finalist</b>)</em><br></p>
-              <a href="https://arxiv.org/pdf/1901.05103.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://youtu.be/0lLnHe0xbZE?t=1404" target="_blank"><button class="smallbtn"><i class="fab fa-youtube iconbtn"></i>Oral-Talk</button></a>
-              <a href="https://youtu.be/LILRJzMQw5o" target="new"><button class="smallbtn"><i class="fab fa-youtube iconbtn"></i>Video</button></a>
-              <a href="https://github.com/facebookresearch/DeepSDF" target="_blank"><button class="smallbtn"><i class="fas fa-code iconbtn"></i>Code</button></a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-<!-- third publication -->
-    <div class="card mb-3" style="max-width: 1080px;">
-      <div class="row no-gutters">
-        <div class="col-md-4">
-            <a href="https://arxiv.org/pdf/1809.02057.pdf" target="_blank"><img src="./jjpark_files/slfusion.png" class="card-img" style="width:100%; max-width:320px; margin:10px align:center"></a>
-        </div>
-        <div class="col-md-8">
-          <div class="card-body">
-            <h5 class="card-title">Surface Light Field Fusion</h5>
-            <p class="card-text author">Jeong Joon Park, Richard Newcombe, Steve Seitz<br><em>3DV 2018 (Oral)</em><br></p>
-              <a href="https://arxiv.org/pdf/1809.02057.pdf" target="_blank"><button class="smallbtn"><i class="far fa-file-alt iconbtn"></i>Paper</button></a>
-              <a href="https://grail.cs.washington.edu/projects/slfusion/" target="_blank"><button class="smallbtn"><i class="far fa-window-maximize iconbtn"></i>Website</button></a>
-              <a href="https://youtu.be/CLQIkchy3Ak" target="new"><button class="smallbtn"><i class="fab fa-youtube iconbtn"></i>Video</button></a>
-            </p>
-              <br><br>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
-
-  </body>
+</body>
 </html>
